@@ -3,6 +3,7 @@
 - 作成：新規事業開発部 課長（担当：経営ダッシュボード）
 - 作成日：2026-12-07
 - 状態：検討段階（製品コードは未着手、外部への連絡なし）
+- 社長向けスライド：https://claude.ai/artifact/6EPUJUw3tMjfbk2Wc6yyox （17枚）
 - 付録（調査担当の詳細メモ、出典URL付き）
   - [A 競合調査](appendix/A-competitors.md)
   - [B 法的リスク](appendix/B-legal.md)
