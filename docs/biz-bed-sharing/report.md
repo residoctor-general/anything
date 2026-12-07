@@ -8,6 +8,7 @@
   - [付録B ユースケースと必要機能](appendix/b-usecases.md)
   - [付録C 法令・ガイドライン調査](appendix/c-legal.md)
   - [付録D 予算・調達・市場・福岡](appendix/d-market.md)
+- 社長向けスライド（17枚）：https://claude.ai/artifact/X5rStWSDgQJ586AAQrW57k
 - 表記：【確認】は一次資料で確認したもの、【推測】は課長または調査担当の見立て、【未確認】は調べたが確認できなかったもの。
 
 ---
