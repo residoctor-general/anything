@@ -3,6 +3,7 @@
 - 作成：合同会社レジノバ 新規事業開発部（Web問診担当 課長）
 - 作成日：2026-12-07
 - 状態：検討段階。製品のコードは書いていない。外部への連絡はしていない。
+- 社長向けスライド（13枚）：https://claude.ai/artifact/W4THPEvNA9Rsa7aUpQj7nf
 - 付録（調査担当の作業資料。出典URLはすべてここにある）
   - [付録A 競合調査（27製品）](appendix/A_competitors.md)
   - [付録B 法務リサーチ（SaMD該当性・個人情報・安全管理ほか）](appendix/B_legal.md)
