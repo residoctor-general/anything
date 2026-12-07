@@ -4,6 +4,7 @@
 - 作成日：2026-12-07
 - 位置づけ：検討段階の報告。製品のコードは書いていない。外部への連絡は一切していない。
 - 調査の方法：公開情報（公式サイト、官公庁の一次資料、報道、論文）だけを使った。確認できない事項は「未確認」と書いた。
+- 社長向けスライド：https://claude.ai/artifact/6aGWEyGn5YBC7rq2sYiTCa
 - 付属資料（出典URLはすべてこちらにある）
   - [A 国内競合調査（19製品・出典78件）](appendix/A_competitors_japan.md)
   - [B 海外競合調査（21製品・出典71件）](appendix/B_competitors_global.md)
