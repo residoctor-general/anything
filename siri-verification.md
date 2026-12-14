@@ -63,3 +63,20 @@
 - ITmedia「iOS 27の新機能まとめ」 https://www.itmedia.co.jp/mobile/spv/2609/14/news069.html
 - Matthew Cassinelli「Log Health Sample」 https://matthewcassinelli.com/actions/log-health-sample/
 - Apple「Foundation Models framework」 https://developer.apple.com/jp/foundation-models-framework/
+
+## iOS 27.3 公開後の確認（2026-12-14、AI秘書による文献調査）
+
+| 項目 | 結果 | 根拠 |
+|---|---|---|
+| 読み取り | 不明確 | MacRumorsのリリースノートでは、Siri AIが健康や運動の情報に答えられるとある。一方、Appleのサポートページ（9/14版）は「Siri AIでの読み取りは不可」のまま |
+| 書き込み | 血圧、体温などは可（英語と中国語のみ） | サポートページ。体重と服薬は記載なし |
+| 日本語 | **対象外** | 英語（米国）と普通話（中国語）のみ |
+| 相関の質問 | 記載なし | — |
+| 新しいヘルスケアApp | Apple Intelligence対応機種が必要 | 9to5Mac |
+
+**結論**：iOS 27.3でも、日本語のSiriでヘルスケアを読み書きすることはできない見込み。入力の窓口は、うちのアプリのApp Intentsかショートカット、コメントはアプリ内の端末内AI、という方針は変わらない。日本語対応は今後のiOSの更新で再確認する。
+
+出典：
+- MacRumors「Apple Releases iOS 27.3」 https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/
+- 9to5Mac「iOS 27.3 new iPhone features」 https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/
+- Apple サポート https://support.apple.com/118493
