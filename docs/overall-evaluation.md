@@ -15,6 +15,7 @@
 | 8 | 院内マニュアル版管理（medikumiオプション） | 5.5 | 約5万 | 週3〜5h | お知らせ文面 |
 | 保留 | 空床共有 | 4 | — | — | — |
 | 保留 | 転院打診 | 2 | — | — | — |
+| 保留（後回し） | 健診後の前処理ツール（健診システム一式は見送り） | 5 | 0〜3万 | 週1.5〜3h | ダッシュボードの土台ができたら再検討 |
 
 ## 全体所見
 - 全案の社長の手を合計すると週30時間超。同時にはできない。順番に出す。
@@ -47,3 +48,4 @@
 - AIカルテ：claude/biz-ai-scribe ／ https://claude.ai/artifact/6aGWEyGn5YBC7rq2sYiTCa
 - 転院：claude/biz-transfer-coordination ／ https://claude.ai/artifact/Jf3seEh85PeMcy7kkbK4W6
 - サイネージ：claude/biz-waiting-room-signage ／ https://claude.ai/artifact/Sba6BxSrZbi9VSe8z6cBaB
+- 健診システム：claude/biz-health-checkup-software ／ https://claude.ai/artifact/HoJFWXcWZyvwYMaiAb3aTj
